@@ -8,3 +8,7 @@ def farewell(name: str) -> str:
 
 def shout(name: str) -> str:
     return f"{name.upper()}!"
+
+
+def whisper(name: str) -> str:
+    return f"{name.lower()}..."
