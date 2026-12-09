@@ -1,0 +1,26 @@
+# Made-up fixture data only. No real accounts, IDs, keys or certificates.
+items:
+  - name: Example Apple Developer Program membership
+    kind: apple_developer_program
+    expires: 2026-01-20
+    owner: example-owner-a
+  - name: Example App Store Connect distribution certificate
+    kind: app_store_connect_certificate
+    expires: 2025-12-28
+    owner: example-owner-a
+  - name: Example App Store Connect push certificate
+    kind: app_store_connect_certificate
+    expires: 2026-01-31
+    owner: example-owner-b
+  - name: Example App Store Connect development certificate
+    kind: app_store_connect_certificate
+    expires: 2026-09-01
+    owner: example-owner-b
+  - name: Example Google Play developer account registration
+    kind: google_play
+    expires: 2026-01-15
+    owner: example-owner-b
+  - name: Example Google Play upload key
+    kind: google_play
+    expires: 2027-03-01
+    owner: example-owner-a
