@@ -12,3 +12,7 @@ def shout(name: str) -> str:
 
 def whisper(name: str) -> str:
     return f"{name.lower()}..."
+
+
+def title_case(text: str) -> str:
+    return " ".join(word.capitalize() for word in text.split(" "))
